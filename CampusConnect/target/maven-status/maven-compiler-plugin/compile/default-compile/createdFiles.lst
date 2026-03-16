@@ -1,0 +1,6 @@
+models\Hobby.class
+com\mycompany\campusconnect\CampusConnect.class
+models\Tipo.class
+models\Interaccion.class
+models\Estudiante.class
+models\Match.class
